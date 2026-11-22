@@ -318,3 +318,8 @@ nav a{white-space:nowrap}
 .voices.topv blockquote{margin:0}
 @media(max-width:860px){.voices.topv{grid-template-columns:1fr}}
 .jlist .card[hidden],.jfeat[hidden],.sintro[hidden],.jempty[hidden]{display:none}
+
+/* 11/23 記事の中の動画（縦型リール） */
+.article figure.jvideo{margin:28px auto;max-width:400px}
+.article figure.jvideo video{width:100%;display:block;border-radius:6px;background:#000;aspect-ratio:9/16}
+.article figure.jvideo figcaption{font-size:13px;color:#777;margin-top:8px;text-align:center}
