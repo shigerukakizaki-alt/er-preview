@@ -372,3 +372,6 @@ html:lang(ja) :is(th,td){overflow-wrap:break-word}
 .price.cat th:first-child{font-size:19px;letter-spacing:.08em}
 .price.cat+.price.cat{margin-top:36px}
 @media(max-width:860px){.price.cat th{font-size:13.5px;padding:12px 8px}.price.cat th:first-child{font-size:16.5px}.price.cat+.price.cat{margin-top:28px}}
+/* 12/15 お客様の声：一件ごとの出典 */
+.voices blockquote .vsrc{display:block;margin-top:8px;font-size:13px;letter-spacing:.06em;color:#d9c08a;text-decoration:underline;text-underline-offset:3px;font-style:normal}
+.voices blockquote .vsrc:hover{color:#fff}
