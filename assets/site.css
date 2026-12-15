@@ -365,3 +365,5 @@ html:lang(ja) :is(th,td){overflow-wrap:break-word}
   html:lang(en) nav{width:100%;overflow-x:auto;white-space:nowrap;padding-bottom:4px;-webkit-overflow-scrolling:touch}
 }
 @media(max-width:860px){.spec.wide th{width:7.5em;padding-right:10px}}
+.producer h2 .yomi{display:block;font-size:14px;letter-spacing:.18em;color:#d9c08a;margin-top:8px;font-weight:400}
+@media(max-width:860px){.producer .split2>img{height:420px !important}}
