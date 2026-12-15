@@ -330,3 +330,8 @@ nav a{white-space:nowrap}
   header .wrap{flex-wrap:wrap;height:auto;padding-top:14px;padding-bottom:10px;row-gap:10px}
   nav{width:100%;overflow-x:auto;white-space:nowrap;padding-bottom:4px;-webkit-overflow-scrolling:touch}
 }
+
+/* 12/15 料金表を神社体験／グルメ体験に分ける */
+h3.pcat{font-size:20px;margin:34px 0 12px;color:#f3e3c3;letter-spacing:.04em}
+h2+h3.pcat{margin-top:14px}
+.price th:nth-child(1){width:40%}.price th:nth-child(2){width:20%}
