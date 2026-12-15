@@ -367,3 +367,8 @@ html:lang(ja) :is(th,td){overflow-wrap:break-word}
 @media(max-width:860px){.spec.wide th{width:7.5em;padding-right:10px}}
 .producer h2 .yomi{display:block;font-size:14px;letter-spacing:.18em;color:#d9c08a;margin-top:8px;font-weight:400}
 @media(max-width:860px){.producer .split2>img{height:420px !important}}
+/* 12/15 料金表：赤帯の1列目に区分名を入れ、文字を大きく */
+.price.cat th{font-size:15.5px;padding:14px 14px;letter-spacing:.04em}
+.price.cat th:first-child{font-size:19px;letter-spacing:.08em}
+.price.cat+.price.cat{margin-top:36px}
+@media(max-width:860px){.price.cat th{font-size:13.5px;padding:12px 8px}.price.cat th:first-child{font-size:16.5px}.price.cat+.price.cat{margin-top:28px}}
