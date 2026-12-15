@@ -335,3 +335,32 @@ nav a{white-space:nowrap}
 h3.pcat{font-size:20px;margin:34px 0 12px;color:#f3e3c3;letter-spacing:.04em}
 h2+h3.pcat{margin-top:14px}
 .price th:nth-child(1){width:40%}.price th:nth-child(2){width:20%}
+
+/* ================= 12/15 組版（編集の基本ルール） =================
+   日本語：①禁則処理は厳格に（行頭に句読点・小書きの仮名・長音、行末に起こし括弧を置かない）
+           ②見出し・リード・キャプション・表・カードの短文は、文節で改行（語の途中で切らない。切れ目は tools/typo.pl が入れる）
+           ③本文は両端揃え（箱組）。最終行に1〜2字だけ残さない
+           ④1行は40字前後まで ⑤和文と欧文・数字の間は四分アキ（手打ちのスペースは入れない）
+   英語　：①本文は左揃え・ハイフンで単語を切らない ②見出しは各行の長さをそろえる
+           ③段落の最終行に1語だけ残さない ④1行を長くしすぎない ⑤数字は表で桁をそろえる */
+.wrap.narrow{max-width:740px}
+.price,.spec,.meta,.timeline b{font-variant-numeric:tabular-nums}
+body{overflow-wrap:break-word;hyphens:manual;-webkit-hyphens:manual}
+h1,h2,h3,h4,.motto,dt,figcaption,.lead{text-wrap:balance}
+p,li,dd,td{text-wrap:pretty}
+
+html:lang(ja) body{line-break:strict;text-autospace:normal;font-kerning:normal}
+html:lang(ja) :is(h1,h2,h3,h4,figcaption,th,td,dt,label,cite,.btn,.motto,.tag,.eyebrow,.meta,.go,.small,.sintro,.proof,.names,.facts,.banners,.stabs,.tasrc,.rtag,.cap,.hero p,.pagehead p,.exphero p,.head p,.card p,.box p,.why p,.doors p,.pcard p,.jfeat p,.jcta p,.jempty){word-break:keep-all;overflow-wrap:anywhere;text-align:left}
+html:lang(ja) :is(p,dd,li){text-align:justify}
+html:lang(ja) :is(.orig,footer p,footer li){text-align:left}
+html:lang(ja) :is(h1,h2,h3){line-height:1.45;font-feature-settings:"palt";letter-spacing:.05em}
+html:lang(ja) .hero h1{line-height:1.35}
+html:lang(ja) .voices blockquote .orig{word-break:normal;text-wrap:pretty}
+html:lang(ja) :is(th,td){overflow-wrap:break-word}
+.price td:nth-child(2),.price th{white-space:nowrap}
+.brand{flex:none}.brand span{white-space:nowrap}
+/* 英語のメニューは項目が多いので、1400px以下で2段にする */
+@media(max-width:1400px){
+  html:lang(en) header .wrap{flex-wrap:wrap;height:auto;padding-top:14px;padding-bottom:10px;row-gap:10px}
+  html:lang(en) nav{width:100%;overflow-x:auto;white-space:nowrap;padding-bottom:4px;-webkit-overflow-scrolling:touch}
+}
