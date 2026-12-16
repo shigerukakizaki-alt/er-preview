@@ -375,3 +375,12 @@ html:lang(ja) :is(th,td){overflow-wrap:break-word}
 /* 12/15 お客様の声：一件ごとの出典 */
 .voices blockquote .vsrc{display:block;margin-top:8px;font-size:13px;letter-spacing:.06em;color:#d9c08a;text-decoration:underline;text-underline-offset:3px;font-style:normal}
 .voices blockquote .vsrc:hover{color:#fff}
+
+/* 12/16 動画：枠のどこを押しても再生（音あり）。再生中は題名の帯を隠して操作バーを出す */
+.vp,.vp video{cursor:pointer}
+.vp.playing,.vp.playing video{cursor:auto}
+.reel figcaption,.reel .rtag,.vp .play{pointer-events:none}
+.vp.playing .play,.reel.playing .rtag,.reel.playing figcaption{display:none}
+.article figure.jvideo{position:relative}
+.jvideo .play{position:absolute;left:50%;top:calc(50% - 16px);transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;border:1px solid #C9A567;background:rgba(43,7,7,.6)}
+.jvideo .play:after{content:"";position:absolute;left:26px;top:21px;border-left:17px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent}
